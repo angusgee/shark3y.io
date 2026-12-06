@@ -16,7 +16,7 @@ export default function Home() {
           security researcher &middot; bug bounty hunter
         </p>
         <p className="text-body max-w-lg leading-relaxed">
-          Security researcher and bug bounty hunter with 30+ CVEs. Get in touch for web pentesting, secure code review, or collabs.
+          Security researcher and bug bounty hunter with 40+ CVEs. Get in touch for help with pentesting or secure code review.
         </p>
       </section>
 
