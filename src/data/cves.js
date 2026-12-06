@@ -242,7 +242,7 @@ export const cves = [
     description: 'Zarinpal Gateway for WooCommerce <= 5.0.16 - Improper Access Control to Payment Status Update',
     cvss: 7.7,
     date: '2026-02-17',
-    url: 'https://www.wordfence.com/threat-intel/vulnerabilities/id/e33fcd17-318b-408e-86bf-b4ece46121cc',
+    url: 'https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/zarinpal-woocommerce-payment-gateway/zarinpal-gateway-for-woocommerce-5016-improper-access-control-to-payment-status-update',
   },
   {
     id: 'CVE-2026-1843',
@@ -264,6 +264,13 @@ export const cves = [
     cvss: 4.9,
     date: '2026-05-04',
     url: 'https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/loco-translate/loco-translate-282-authenticated-translator-path-traversal-to-limited-file-read-via-ref-parameter',
+  },
+  {
+    id: 'CVE-2025-14427',
+    description: 'Shield Security: Blocks Bots, Protects Users, and Prevents Security Breaches <= 21.0.9 - Missing Authorization to Authenticated (Subscriber+) Email MFA Update',
+    cvss: 4.3,
+    date: '2026-02-18',
+    url: 'https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wp-simple-firewall/shield-security-blocks-bots-protects-users-and-prevents-security-breaches-2109-missing-authorization-to-authenticated-subscriber-email-mfa-update',
   },
   {
     id: 'CVE-2026-1206',
